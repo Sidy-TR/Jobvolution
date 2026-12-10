@@ -1,0 +1,1010 @@
+[
+  {
+    "Année": 2004,
+    "Libellé": "Total",
+    "Effectif": 25550000,
+    "Part": 100.0
+  },
+  {
+    "Année": 2005,
+    "Libellé": "Total",
+    "Effectif": 25741500,
+    "Part": 100.0
+  },
+  {
+    "Année": 2006,
+    "Libellé": "Total",
+    "Effectif": 25922800,
+    "Part": 100.0
+  },
+  {
+    "Année": 2007,
+    "Libellé": "Total",
+    "Effectif": 26367800,
+    "Part": 100.0
+  },
+  {
+    "Année": 2008,
+    "Libellé": "Total",
+    "Effectif": 26719500,
+    "Part": 100.0
+  },
+  {
+    "Année": 2009,
+    "Libellé": "Total",
+    "Effectif": 26453700,
+    "Part": 100.0
+  },
+  {
+    "Année": 2010,
+    "Libellé": "Total",
+    "Effectif": 26521100,
+    "Part": 100.0
+  },
+  {
+    "Année": 2011,
+    "Libellé": "Total",
+    "Effectif": 26559000,
+    "Part": 100.0
+  },
+  {
+    "Année": 2012,
+    "Libellé": "Total",
+    "Effectif": 26610600,
+    "Part": 100.0
+  },
+  {
+    "Année": 2013,
+    "Libellé": "Total",
+    "Effectif": 26591700,
+    "Part": 100.0
+  },
+  {
+    "Année": 2014,
+    "Libellé": "Total",
+    "Effectif": 26628900,
+    "Part": 100.0
+  },
+  {
+    "Année": 2015,
+    "Libellé": "Total",
+    "Effectif": 26689300,
+    "Part": 100.0
+  },
+  {
+    "Année": 2016,
+    "Libellé": "Total",
+    "Effectif": 26820600,
+    "Part": 100.0
+  },
+  {
+    "Année": 2017,
+    "Libellé": "Total",
+    "Effectif": 27062900,
+    "Part": 100.0
+  },
+  {
+    "Année": 2018,
+    "Libellé": "Total",
+    "Effectif": 27321800,
+    "Part": 100.0
+  },
+  {
+    "Année": 2019,
+    "Libellé": "Total",
+    "Effectif": 27495100,
+    "Part": 100.0
+  },
+  {
+    "Année": 2020,
+    "Libellé": "Total",
+    "Effectif": 27456300,
+    "Part": 100.0
+  },
+  {
+    "Année": 2021,
+    "Libellé": "Total",
+    "Effectif": 28066900,
+    "Part": 100.0
+  },
+  {
+    "Année": 2022,
+    "Libellé": "Total",
+    "Effectif": 28557400,
+    "Part": 100.0
+  },
+  {
+    "Année": 2023,
+    "Libellé": "Total",
+    "Effectif": 28767800,
+    "Part": 100.0
+  },
+  {
+    "Année": 2024,
+    "Libellé": "Total",
+    "Effectif": 29022000,
+    "Part": 100.0
+  },
+  {
+    "Année": 2004,
+    "Libellé": "Agriculteurs",
+    "Effectif": 755900,
+    "Part": 3.0
+  },
+  {
+    "Année": 2005,
+    "Libellé": "Agriculteurs",
+    "Effectif": 721900,
+    "Part": 2.8
+  },
+  {
+    "Année": 2006,
+    "Libellé": "Agriculteurs",
+    "Effectif": 754800,
+    "Part": 2.9
+  },
+  {
+    "Année": 2007,
+    "Libellé": "Agriculteurs",
+    "Effectif": 653900,
+    "Part": 2.5
+  },
+  {
+    "Année": 2008,
+    "Libellé": "Agriculteurs",
+    "Effectif": 583700,
+    "Part": 2.2
+  },
+  {
+    "Année": 2009,
+    "Libellé": "Agriculteurs",
+    "Effectif": 631800,
+    "Part": 2.4
+  },
+  {
+    "Année": 2010,
+    "Libellé": "Agriculteurs",
+    "Effectif": 627800,
+    "Part": 2.4
+  },
+  {
+    "Année": 2011,
+    "Libellé": "Agriculteurs",
+    "Effectif": 626500,
+    "Part": 2.4
+  },
+  {
+    "Année": 2012,
+    "Libellé": "Agriculteurs",
+    "Effectif": 618600,
+    "Part": 2.3
+  },
+  {
+    "Année": 2013,
+    "Libellé": "Agriculteurs",
+    "Effectif": 634100,
+    "Part": 2.4
+  },
+  {
+    "Année": 2014,
+    "Libellé": "Agriculteurs",
+    "Effectif": 599200,
+    "Part": 2.3
+  },
+  {
+    "Année": 2015,
+    "Libellé": "Agriculteurs",
+    "Effectif": 571400,
+    "Part": 2.1
+  },
+  {
+    "Année": 2016,
+    "Libellé": "Agriculteurs",
+    "Effectif": 576800,
+    "Part": 2.2
+  },
+  {
+    "Année": 2017,
+    "Libellé": "Agriculteurs",
+    "Effectif": 534100,
+    "Part": 2.0
+  },
+  {
+    "Année": 2018,
+    "Libellé": "Agriculteurs",
+    "Effectif": 508600,
+    "Part": 1.9
+  },
+  {
+    "Année": 2019,
+    "Libellé": "Agriculteurs",
+    "Effectif": 500800,
+    "Part": 1.8
+  },
+  {
+    "Année": 2020,
+    "Libellé": "Agriculteurs",
+    "Effectif": 472200,
+    "Part": 1.7
+  },
+  {
+    "Année": 2021,
+    "Libellé": "Agriculteurs",
+    "Effectif": 424700,
+    "Part": 1.5
+  },
+  {
+    "Année": 2022,
+    "Libellé": "Agriculteurs",
+    "Effectif": 450900,
+    "Part": 1.6
+  },
+  {
+    "Année": 2023,
+    "Libellé": "Agriculteurs",
+    "Effectif": 430800,
+    "Part": 1.5
+  },
+  {
+    "Année": 2024,
+    "Libellé": "Agriculteurs",
+    "Effectif": 388800,
+    "Part": 1.3
+  },
+  {
+    "Année": 2004,
+    "Libellé": "Artisans, commerçants et chefs d’entreprise",
+    "Effectif": 1401100,
+    "Part": 5.5
+  },
+  {
+    "Année": 2005,
+    "Libellé": "Artisans, commerçants et chefs d’entreprise",
+    "Effectif": 1430900,
+    "Part": 5.6
+  },
+  {
+    "Année": 2006,
+    "Libellé": "Artisans, commerçants et chefs d’entreprise",
+    "Effectif": 1499600,
+    "Part": 5.8
+  },
+  {
+    "Année": 2007,
+    "Libellé": "Artisans, commerçants et chefs d’entreprise",
+    "Effectif": 1521000,
+    "Part": 5.8
+  },
+  {
+    "Année": 2008,
+    "Libellé": "Artisans, commerçants et chefs d’entreprise",
+    "Effectif": 1511000,
+    "Part": 5.7
+  },
+  {
+    "Année": 2009,
+    "Libellé": "Artisans, commerçants et chefs d’entreprise",
+    "Effectif": 1527900,
+    "Part": 5.8
+  },
+  {
+    "Année": 2010,
+    "Libellé": "Artisans, commerçants et chefs d’entreprise",
+    "Effectif": 1619600,
+    "Part": 6.1
+  },
+  {
+    "Année": 2011,
+    "Libellé": "Artisans, commerçants et chefs d’entreprise",
+    "Effectif": 1583000,
+    "Part": 6.0
+  },
+  {
+    "Année": 2012,
+    "Libellé": "Artisans, commerçants et chefs d’entreprise",
+    "Effectif": 1565600,
+    "Part": 5.9
+  },
+  {
+    "Année": 2013,
+    "Libellé": "Artisans, commerçants et chefs d’entreprise",
+    "Effectif": 1510000,
+    "Part": 5.7
+  },
+  {
+    "Année": 2014,
+    "Libellé": "Artisans, commerçants et chefs d’entreprise",
+    "Effectif": 1537200,
+    "Part": 5.8
+  },
+  {
+    "Année": 2015,
+    "Libellé": "Artisans, commerçants et chefs d’entreprise",
+    "Effectif": 1532500,
+    "Part": 5.7
+  },
+  {
+    "Année": 2016,
+    "Libellé": "Artisans, commerçants et chefs d’entreprise",
+    "Effectif": 1577700,
+    "Part": 5.9
+  },
+  {
+    "Année": 2017,
+    "Libellé": "Artisans, commerçants et chefs d’entreprise",
+    "Effectif": 1576500,
+    "Part": 5.8
+  },
+  {
+    "Année": 2018,
+    "Libellé": "Artisans, commerçants et chefs d’entreprise",
+    "Effectif": 1587000,
+    "Part": 5.8
+  },
+  {
+    "Année": 2019,
+    "Libellé": "Artisans, commerçants et chefs d’entreprise",
+    "Effectif": 1655700,
+    "Part": 6.0
+  },
+  {
+    "Année": 2020,
+    "Libellé": "Artisans, commerçants et chefs d’entreprise",
+    "Effectif": 1673300,
+    "Part": 6.1
+  },
+  {
+    "Année": 2021,
+    "Libellé": "Artisans, commerçants et chefs d’entreprise",
+    "Effectif": 1820000,
+    "Part": 6.5
+  },
+  {
+    "Année": 2022,
+    "Libellé": "Artisans, commerçants et chefs d’entreprise",
+    "Effectif": 1953000,
+    "Part": 6.8
+  },
+  {
+    "Année": 2023,
+    "Libellé": "Artisans, commerçants et chefs d’entreprise",
+    "Effectif": 1926900,
+    "Part": 6.7
+  },
+  {
+    "Année": 2024,
+    "Libellé": "Artisans, commerçants et chefs d’entreprise",
+    "Effectif": 1986500,
+    "Part": 6.8
+  },
+  {
+    "Année": 2004,
+    "Libellé": "Cadres et professions intellectuelles supérieures",
+    "Effectif": 3947200,
+    "Part": 15.4
+  },
+  {
+    "Année": 2005,
+    "Libellé": "Cadres et professions intellectuelles supérieures",
+    "Effectif": 4103300,
+    "Part": 15.9
+  },
+  {
+    "Année": 2006,
+    "Libellé": "Cadres et professions intellectuelles supérieures",
+    "Effectif": 4179900,
+    "Part": 16.1
+  },
+  {
+    "Année": 2007,
+    "Libellé": "Cadres et professions intellectuelles supérieures",
+    "Effectif": 4278900,
+    "Part": 16.2
+  },
+  {
+    "Année": 2008,
+    "Libellé": "Cadres et professions intellectuelles supérieures",
+    "Effectif": 4400500,
+    "Part": 16.5
+  },
+  {
+    "Année": 2009,
+    "Libellé": "Cadres et professions intellectuelles supérieures",
+    "Effectif": 4441800,
+    "Part": 16.8
+  },
+  {
+    "Année": 2010,
+    "Libellé": "Cadres et professions intellectuelles supérieures",
+    "Effectif": 4537200,
+    "Part": 17.1
+  },
+  {
+    "Année": 2011,
+    "Libellé": "Cadres et professions intellectuelles supérieures",
+    "Effectif": 4757100,
+    "Part": 17.9
+  },
+  {
+    "Année": 2012,
+    "Libellé": "Cadres et professions intellectuelles supérieures",
+    "Effectif": 4871000,
+    "Part": 18.3
+  },
+  {
+    "Année": 2013,
+    "Libellé": "Cadres et professions intellectuelles supérieures",
+    "Effectif": 4732900,
+    "Part": 17.8
+  },
+  {
+    "Année": 2014,
+    "Libellé": "Cadres et professions intellectuelles supérieures",
+    "Effectif": 4668900,
+    "Part": 17.5
+  },
+  {
+    "Année": 2015,
+    "Libellé": "Cadres et professions intellectuelles supérieures",
+    "Effectif": 4839200,
+    "Part": 18.1
+  },
+  {
+    "Année": 2016,
+    "Libellé": "Cadres et professions intellectuelles supérieures",
+    "Effectif": 4927100,
+    "Part": 18.4
+  },
+  {
+    "Année": 2017,
+    "Libellé": "Cadres et professions intellectuelles supérieures",
+    "Effectif": 5035200,
+    "Part": 18.6
+  },
+  {
+    "Année": 2018,
+    "Libellé": "Cadres et professions intellectuelles supérieures",
+    "Effectif": 5184600,
+    "Part": 19.0
+  },
+  {
+    "Année": 2019,
+    "Libellé": "Cadres et professions intellectuelles supérieures",
+    "Effectif": 5485900,
+    "Part": 20.0
+  },
+  {
+    "Année": 2020,
+    "Libellé": "Cadres et professions intellectuelles supérieures",
+    "Effectif": 5780000,
+    "Part": 21.1
+  },
+  {
+    "Année": 2021,
+    "Libellé": "Cadres et professions intellectuelles supérieures",
+    "Effectif": 6031800,
+    "Part": 21.5
+  },
+  {
+    "Année": 2022,
+    "Libellé": "Cadres et professions intellectuelles supérieures",
+    "Effectif": 6181100,
+    "Part": 21.6
+  },
+  {
+    "Année": 2023,
+    "Libellé": "Cadres et professions intellectuelles supérieures",
+    "Effectif": 6451100,
+    "Part": 22.4
+  },
+  {
+    "Année": 2024,
+    "Libellé": "Cadres et professions intellectuelles supérieures",
+    "Effectif": 6663800,
+    "Part": 23.0
+  },
+  {
+    "Année": 2004,
+    "Libellé": "Professions intermédiaires",
+    "Effectif": 5643100,
+    "Part": 22.1
+  },
+  {
+    "Année": 2005,
+    "Libellé": "Professions intermédiaires",
+    "Effectif": 5666700,
+    "Part": 22.0
+  },
+  {
+    "Année": 2006,
+    "Libellé": "Professions intermédiaires",
+    "Effectif": 5708900,
+    "Part": 22.0
+  },
+  {
+    "Année": 2007,
+    "Libellé": "Professions intermédiaires",
+    "Effectif": 5802800,
+    "Part": 22.0
+  },
+  {
+    "Année": 2008,
+    "Libellé": "Professions intermédiaires",
+    "Effectif": 6058600,
+    "Part": 22.7
+  },
+  {
+    "Année": 2009,
+    "Libellé": "Professions intermédiaires",
+    "Effectif": 6097800,
+    "Part": 23.1
+  },
+  {
+    "Année": 2010,
+    "Libellé": "Professions intermédiaires",
+    "Effectif": 6167300,
+    "Part": 23.3
+  },
+  {
+    "Année": 2011,
+    "Libellé": "Professions intermédiaires",
+    "Effectif": 6198700,
+    "Part": 23.3
+  },
+  {
+    "Année": 2012,
+    "Libellé": "Professions intermédiaires",
+    "Effectif": 6267200,
+    "Part": 23.6
+  },
+  {
+    "Année": 2013,
+    "Libellé": "Professions intermédiaires",
+    "Effectif": 6467000,
+    "Part": 24.3
+  },
+  {
+    "Année": 2014,
+    "Libellé": "Professions intermédiaires",
+    "Effectif": 6566500,
+    "Part": 24.7
+  },
+  {
+    "Année": 2015,
+    "Libellé": "Professions intermédiaires",
+    "Effectif": 6545000,
+    "Part": 24.5
+  },
+  {
+    "Année": 2016,
+    "Libellé": "Professions intermédiaires",
+    "Effectif": 6680300,
+    "Part": 24.9
+  },
+  {
+    "Année": 2017,
+    "Libellé": "Professions intermédiaires",
+    "Effectif": 6717800,
+    "Part": 24.8
+  },
+  {
+    "Année": 2018,
+    "Libellé": "Professions intermédiaires",
+    "Effectif": 6799600,
+    "Part": 24.9
+  },
+  {
+    "Année": 2019,
+    "Libellé": "Professions intermédiaires",
+    "Effectif": 6815700,
+    "Part": 24.8
+  },
+  {
+    "Année": 2020,
+    "Libellé": "Professions intermédiaires",
+    "Effectif": 6897400,
+    "Part": 25.1
+  },
+  {
+    "Année": 2021,
+    "Libellé": "Professions intermédiaires",
+    "Effectif": 6946500,
+    "Part": 24.7
+  },
+  {
+    "Année": 2022,
+    "Libellé": "Professions intermédiaires",
+    "Effectif": 7039500,
+    "Part": 24.7
+  },
+  {
+    "Année": 2023,
+    "Libellé": "Professions intermédiaires",
+    "Effectif": 7228300,
+    "Part": 25.1
+  },
+  {
+    "Année": 2024,
+    "Libellé": "Professions intermédiaires",
+    "Effectif": 7303400,
+    "Part": 25.2
+  },
+  {
+    "Année": 2004,
+    "Libellé": "Employés",
+    "Effectif": 7680000,
+    "Part": 30.0
+  },
+  {
+    "Année": 2005,
+    "Libellé": "Employés",
+    "Effectif": 7783500,
+    "Part": 30.2
+  },
+  {
+    "Année": 2006,
+    "Libellé": "Employés",
+    "Effectif": 7776600,
+    "Part": 30.0
+  },
+  {
+    "Année": 2007,
+    "Libellé": "Employés",
+    "Effectif": 7981200,
+    "Part": 30.3
+  },
+  {
+    "Année": 2008,
+    "Libellé": "Employés",
+    "Effectif": 8090800,
+    "Part": 30.3
+  },
+  {
+    "Année": 2009,
+    "Libellé": "Employés",
+    "Effectif": 7973200,
+    "Part": 30.1
+  },
+  {
+    "Année": 2010,
+    "Libellé": "Employés",
+    "Effectif": 7886100,
+    "Part": 29.8
+  },
+  {
+    "Année": 2011,
+    "Libellé": "Employés",
+    "Effectif": 7760300,
+    "Part": 29.2
+  },
+  {
+    "Année": 2012,
+    "Libellé": "Employés",
+    "Effectif": 7716600,
+    "Part": 29.0
+  },
+  {
+    "Année": 2013,
+    "Libellé": "Employés",
+    "Effectif": 7737300,
+    "Part": 29.1
+  },
+  {
+    "Année": 2014,
+    "Libellé": "Employés",
+    "Effectif": 7770700,
+    "Part": 29.1
+  },
+  {
+    "Année": 2015,
+    "Libellé": "Employés",
+    "Effectif": 7727400,
+    "Part": 29.0
+  },
+  {
+    "Année": 2016,
+    "Libellé": "Employés",
+    "Effectif": 7544400,
+    "Part": 28.1
+  },
+  {
+    "Année": 2017,
+    "Libellé": "Employés",
+    "Effectif": 7556800,
+    "Part": 27.9
+  },
+  {
+    "Année": 2018,
+    "Libellé": "Employés",
+    "Effectif": 7620700,
+    "Part": 27.9
+  },
+  {
+    "Année": 2019,
+    "Libellé": "Employés",
+    "Effectif": 7555300,
+    "Part": 27.5
+  },
+  {
+    "Année": 2020,
+    "Libellé": "Employés",
+    "Effectif": 7268600,
+    "Part": 26.4
+  },
+  {
+    "Année": 2021,
+    "Libellé": "Employés",
+    "Effectif": 7343100,
+    "Part": 26.1
+  },
+  {
+    "Année": 2022,
+    "Libellé": "Employés",
+    "Effectif": 7404600,
+    "Part": 26.0
+  },
+  {
+    "Année": 2023,
+    "Libellé": "Employés",
+    "Effectif": 7239100,
+    "Part": 25.1
+  },
+  {
+    "Année": 2024,
+    "Libellé": "Employés",
+    "Effectif": 7212000,
+    "Part": 24.9
+  },
+  {
+    "Année": 2004,
+    "Libellé": "Ouvriers",
+    "Effectif": 6024700,
+    "Part": 23.6
+  },
+  {
+    "Année": 2005,
+    "Libellé": "Ouvriers",
+    "Effectif": 5930200,
+    "Part": 23.0
+  },
+  {
+    "Année": 2006,
+    "Libellé": "Ouvriers",
+    "Effectif": 5899200,
+    "Part": 22.7
+  },
+  {
+    "Année": 2007,
+    "Libellé": "Ouvriers",
+    "Effectif": 6023500,
+    "Part": 22.9
+  },
+  {
+    "Année": 2008,
+    "Libellé": "Ouvriers",
+    "Effectif": 5966100,
+    "Part": 22.4
+  },
+  {
+    "Année": 2009,
+    "Libellé": "Ouvriers",
+    "Effectif": 5677600,
+    "Part": 21.5
+  },
+  {
+    "Année": 2010,
+    "Libellé": "Ouvriers",
+    "Effectif": 5579900,
+    "Part": 21.0
+  },
+  {
+    "Année": 2011,
+    "Libellé": "Ouvriers",
+    "Effectif": 5531100,
+    "Part": 20.8
+  },
+  {
+    "Année": 2012,
+    "Libellé": "Ouvriers",
+    "Effectif": 5470200,
+    "Part": 20.6
+  },
+  {
+    "Année": 2013,
+    "Libellé": "Ouvriers",
+    "Effectif": 5410300,
+    "Part": 20.3
+  },
+  {
+    "Année": 2014,
+    "Libellé": "Ouvriers",
+    "Effectif": 5391300,
+    "Part": 20.2
+  },
+  {
+    "Année": 2015,
+    "Libellé": "Ouvriers",
+    "Effectif": 5371400,
+    "Part": 20.1
+  },
+  {
+    "Année": 2016,
+    "Libellé": "Ouvriers",
+    "Effectif": 5388000,
+    "Part": 20.1
+  },
+  {
+    "Année": 2017,
+    "Libellé": "Ouvriers",
+    "Effectif": 5545000,
+    "Part": 20.5
+  },
+  {
+    "Année": 2018,
+    "Libellé": "Ouvriers",
+    "Effectif": 5490500,
+    "Part": 20.1
+  },
+  {
+    "Année": 2019,
+    "Libellé": "Ouvriers",
+    "Effectif": 5344400,
+    "Part": 19.5
+  },
+  {
+    "Année": 2020,
+    "Libellé": "Ouvriers",
+    "Effectif": 5232400,
+    "Part": 19.0
+  },
+  {
+    "Année": 2021,
+    "Libellé": "Ouvriers",
+    "Effectif": 5356000,
+    "Part": 19.1
+  },
+  {
+    "Année": 2022,
+    "Libellé": "Ouvriers",
+    "Effectif": 5407500,
+    "Part": 19.0
+  },
+  {
+    "Année": 2023,
+    "Libellé": "Ouvriers",
+    "Effectif": 5358600,
+    "Part": 18.6
+  },
+  {
+    "Année": 2024,
+    "Libellé": "Ouvriers",
+    "Effectif": 5210100,
+    "Part": 18.0
+  },
+  {
+    "Année": 2004,
+    "Libellé": "Autres (militaires du contingent, non renseignés)",
+    "Effectif": 98000,
+    "Part": 0.4
+  },
+  {
+    "Année": 2005,
+    "Libellé": "Autres (militaires du contingent, non renseignés)",
+    "Effectif": 105000,
+    "Part": 0.4
+  },
+  {
+    "Année": 2006,
+    "Libellé": "Autres (militaires du contingent, non renseignés)",
+    "Effectif": 103900,
+    "Part": 0.4
+  },
+  {
+    "Année": 2007,
+    "Libellé": "Autres (militaires du contingent, non renseignés)",
+    "Effectif": 106700,
+    "Part": 0.4
+  },
+  {
+    "Année": 2008,
+    "Libellé": "Autres (militaires du contingent, non renseignés)",
+    "Effectif": 108900,
+    "Part": 0.4
+  },
+  {
+    "Année": 2009,
+    "Libellé": "Autres (militaires du contingent, non renseignés)",
+    "Effectif": 103600,
+    "Part": 0.4
+  },
+  {
+    "Année": 2010,
+    "Libellé": "Autres (militaires du contingent, non renseignés)",
+    "Effectif": 103300,
+    "Part": 0.4
+  },
+  {
+    "Année": 2011,
+    "Libellé": "Autres (militaires du contingent, non renseignés)",
+    "Effectif": 102300,
+    "Part": 0.4
+  },
+  {
+    "Année": 2012,
+    "Libellé": "Autres (militaires du contingent, non renseignés)",
+    "Effectif": 101500,
+    "Part": 0.4
+  },
+  {
+    "Année": 2013,
+    "Libellé": "Autres (militaires du contingent, non renseignés)",
+    "Effectif": 100200,
+    "Part": 0.4
+  },
+  {
+    "Année": 2014,
+    "Libellé": "Autres (militaires du contingent, non renseignés)",
+    "Effectif": 95100,
+    "Part": 0.4
+  },
+  {
+    "Année": 2015,
+    "Libellé": "Autres (militaires du contingent, non renseignés)",
+    "Effectif": 102500,
+    "Part": 0.4
+  },
+  {
+    "Année": 2016,
+    "Libellé": "Autres (militaires du contingent, non renseignés)",
+    "Effectif": 126400,
+    "Part": 0.5
+  },
+  {
+    "Année": 2017,
+    "Libellé": "Autres (militaires du contingent, non renseignés)",
+    "Effectif": 97600,
+    "Part": 0.4
+  },
+  {
+    "Année": 2018,
+    "Libellé": "Autres (militaires du contingent, non renseignés)",
+    "Effectif": 130700,
+    "Part": 0.5
+  },
+  {
+    "Année": 2019,
+    "Libellé": "Autres (militaires du contingent, non renseignés)",
+    "Effectif": 137300,
+    "Part": 0.5
+  },
+  {
+    "Année": 2020,
+    "Libellé": "Autres (militaires du contingent, non renseignés)",
+    "Effectif": 132400,
+    "Part": 0.5
+  },
+  {
+    "Année": 2021,
+    "Libellé": "Autres (militaires du contingent, non renseignés)",
+    "Effectif": 144600,
+    "Part": 0.5
+  },
+  {
+    "Année": 2022,
+    "Libellé": "Autres (militaires du contingent, non renseignés)",
+    "Effectif": 120800,
+    "Part": 0.4
+  },
+  {
+    "Année": 2023,
+    "Libellé": "Autres (militaires du contingent, non renseignés)",
+    "Effectif": 133000,
+    "Part": 0.5
+  },
+  {
+    "Année": 2024,
+    "Libellé": "Autres (militaires du contingent, non renseignés)",
+    "Effectif": 257500,
+    "Part": 0.9
+  }
+]
