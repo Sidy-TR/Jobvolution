@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Évolution des métiers - PCS</title>
+    <link rel="stylesheet" href="chrono.css">
+    <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+    <script src="chrono.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <a href="index.html" class="back-link">&lt; <span class="back-text">Retour aux courbes PCS</span></a>
+        <select id="metier-select" aria-label="Choisir un métier"></select>
+        <span class="badge" id="secteur-badge">Secteur</span>
+    </header>
+
+    <main>
+        <!-- En-tête mobile (badge + gros chiffre en haut) -->
+        <div class="mobile-top-header">
+            <span class="badge mobile-badge" id="secteur-badge-mobile">Secteur</span>
+            <div class="mobile-trend" id="trend-text-mobile"></div>
+        </div>
+
+        <!-- Zone où D3 génère la frise chronologique -->
+        <div id="timeline-viz"></div>
+
+        <!-- Barre de séparation épaisse et arrondie -->
+        <div class="separator-bar"></div>
+
+        <!-- Zone inférieure unifiée -->
+        <section class="bottom-section">
+
+            <!-- Colonne de gauche dynamique -->
+            <div class="left-panel">
+                <!-- Vue par défaut (aucune bulle survolée) -->
+                <div id="view-default" class="state-content">
+                    <p id="desc-default" class="description-text"></p>
+                    <div class="big-number desktop-only" id="trend-text"></div>
+                </div>
+
+                <!-- Vue au survol d'une bulle -->
+                <div id="view-hover" class="state-content blue-text hidden">
+                    <div class="big-number" id="hover-effectif">0</div>
+                    <h2 id="hover-libelle" class="big-number">actifs</h2>
+                    <div class="big-number" id="hover-annee"></div>
+                </div>
+            </div>
+
+            <!-- Colonne de droite FIXE : Photo du métier -->
+            <div class="right-panel">
+                <div class="photo-container">
+                    <img id="metier-photo" src="" alt="Illustration du métier" onload="this.style.display='block'"
+                        onerror="this.style.display='none'">
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+</body>
+
+</html>
