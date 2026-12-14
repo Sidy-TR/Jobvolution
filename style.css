@@ -32,6 +32,7 @@ body {
   line-height: 1.55;
   color: var(--text);
   background: var(--white);
+  background-color: #ebfdf9;
 }
 
 a {
@@ -203,12 +204,21 @@ main {
 
 .page-chrono main {
   background: var(--hero-bg);
+  background-color: #ebfdf9;
 }
+
+.chrono-top {
+  background-color: transparent; /* Laisse apparaître le fond vert #ebfdf9 de la page */
+}
+
 
 .chrono-top .hero-inner {
   width: 90%;
   max-width: 1260px;
   padding: 14px 0 10px;
+    background-color: #ebfdf9;
+
+  
 }
 
 .chrono-bar {
@@ -216,6 +226,8 @@ main {
   align-items: center;
   justify-content: space-between;
   gap: 20px;
+    background-color: #ebfdf9;
+
 }
 
 .metier-select {
@@ -316,8 +328,8 @@ main {
   margin: 0 auto;
   padding-bottom: 40px;
   display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
-  gap: 50px;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); /* Image plus large */
+  gap: 40px;
   align-items: center;
 }
 
@@ -607,6 +619,58 @@ main {
   }
 }
 
+@media (max-width: 1200px) and (min-width: 769px) {
+  header {
+    padding: 14px 24px;
+    gap: 12px;
+  }
+
+  .back-link {
+    font-size: 0.85rem;
+    white-space: nowrap;
+  }
+
+  select {
+    font-size: 1.05rem;
+    width: 100%;
+    max-width: 420px;
+    min-width: 0;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+  }
+
+  .badge {
+    font-size: 0.8rem;
+    padding: 5px 12px;
+  }
+
+  /* Frise légèrement plus compacte */
+  #timeline-viz {
+    margin: 30px auto 10px auto;
+  }
+
+  /* Grille inférieure resserrée */
+  .bottom-section {
+    gap: 30px;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .big-number {
+    font-size: 2.9rem;
+    font-family: 'DM Sans', sans-serif;
+
+  }
+
+  .description-text {
+    font-size: 1rem;
+  }
+
+  .photo-container {
+    width: 100%; /* Corrige le débordement de 110% */
+    height: 330px; /* Hauteur proportionnée à la largeur réduite */
+  }
+}
 /* ---------- Mobile : page chronologie ---------- */
 
 @media (max-width: 768px) {
