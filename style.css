@@ -765,13 +765,14 @@ main {
 .exploration {
   max-width: 1080px;
   width: calc(100% - 40px);
-  margin: 0 auto 48px;
+  margin: 40px auto 48px;
   padding: 28px;
   background: var(--hero-bg);
   border-radius: 18px;
 }
 .exploration h1 {
-  margin: 0;
+  margin: 0 auto;
+  text-align: center;
   color: var(--navy);
   font-size: clamp(26px, 4vw, 38px);
   line-height: 1.15;
