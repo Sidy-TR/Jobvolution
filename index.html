@@ -57,31 +57,48 @@
     </div>
 
     <!-- Exploration des métiers -->
-    <section class="exploration" aria-labelledby="exploration-titre">
-      <h1 id="exploration-titre">Explorer les métiers</h1>
-      <p>Évolution des effectifs en France de 2004 à 2024.</p>
-      <div class="exploration-filtres">
-        <div class="filtres-tendance" role="group" aria-label="Filtrer par évolution">
-          <button type="button" data-tendance="tous" aria-pressed="true">
-            Tous
-          </button>
-          <button type="button" data-tendance="croissance" aria-pressed="false">
-            En croissance
-          </button>
-          <button type="button" data-tendance="recul" aria-pressed="false">
-            En recul
-          </button>
+ <!-- Exploration des métiers -->
+      <section class="exploration" aria-labelledby="exploration-titre">
+        <h1 id="exploration-titre">Explorer les métiers</h1>
+        <p>Évolution des effectifs en France de 2004 à 2024.</p>
+        <div class="exploration-filtres">
+          <div
+            class="filtres-tendance"
+            role="group"
+            aria-label="Filtrer par évolution"
+          >
+            <button type="button" data-tendance="tous" aria-pressed="true">
+              Tous
+            </button>
+            <button
+              type="button"
+              data-tendance="croissance"
+              aria-pressed="false"
+            >
+              En croissance
+            </button>
+            <button type="button" data-tendance="recul" aria-pressed="false">
+              En recul
+            </button>
+          </div>
+          <div class="filtre-secteur">
+            <label for="filtre-secteur">Secteurs :</label>
+            <select id="filtre-secteur" class="metier-select">
+              <option value="tous">Tous les secteurs</option>
+              <option value="Primaire">Primaire</option>
+              <option value="Secondaire">Secondaire</option>
+              <option value="Tertiaire">Tertiaire</option>
+            </select>
+          </div>
         </div>
-        <div class="filtre-secteur">
-          <label for="filtre-secteur">Secteurs :</label>
-          <select id="filtre-secteur" class="metier-select">
-            <option value="tous">Tous les secteurs</option>
-            <option value="Primaire">Primaire</option>
-            <option value="Secondaire">Secondaire</option>
-            <option value="Tertiaire">Tertiaire</option>
-          </select>
-        </div>
-      </div>
+        <div class="footer-col">
+          <h3>Données</h3>
+          <a href="https://dares.travail-emploi.gouv.fr/donnees/portraits-statistiques-des-metiers">Dares : Portraits statistiques des métiers</a>
+        <p id="resultat-metiers" role="status">Chargement des métiers…</p>
+        <div id="liste-metiers" class="liste-metiers"></div>
+        <noscript>Activez JavaScript pour explorer les métiers.</noscript>
+      </section>
+
 
   </main>
 
