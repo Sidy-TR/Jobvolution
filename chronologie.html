@@ -1,66 +1,105 @@
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Évolution des métiers - PCS</title>
-    <link rel="stylesheet" href="chrono.css">
-    <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
-    <script src="chrono.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chronologie – Job’Volution</title>
+  <link rel="icon" type="image/png" href="img/embleme.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..800;1,9..40,300..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/d3@7"></script>
+  <script src="chrono.js" defer></script>
 </head>
+<body class="page-chrono">
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">
+        <img src="img/embleme.svg" alt="">
+        <span>Job’Volution</span>
+      </a>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="index.html">Accueil</a>
+        <a href="chronologie.html">Chronologie</a>
+        <a href="mentions-legales.html">Mentions légales</a>
+      </nav>
+    </div>
+  </header>
 
-<body>
+  <!-- Choix du métier et secteur (en haut de la page, hors en-tête) -->
+  <div class="hero chrono-top">
+    <div class="hero-inner chrono-bar">
+      <select id="metier-select" class="metier-select" aria-label="Choisir un métier"></select>
+      <span class="badge" id="secteur-badge">Secteur</span>
+    </div>
+  </div>
 
-    <header>
-        <a href="index.html" class="back-link">&lt; <span class="back-text">Retour aux courbes PCS</span></a>
-        <select id="metier-select" aria-label="Choisir un métier"></select>
-        <span class="badge" id="secteur-badge">Secteur</span>
-    </header>
+  <main>
+    <!-- En-tête mobile (badge + gros chiffre en haut) -->
+    <div class="mobile-top-header">
+      <span class="badge mobile-badge" id="secteur-badge-mobile">Secteur</span>
+      <div class="mobile-trend" id="trend-text-mobile"></div>
+    </div>
 
-    <main>
-        <!-- En-tête mobile (badge + gros chiffre en haut) -->
-        <div class="mobile-top-header">
-            <span class="badge mobile-badge" id="secteur-badge-mobile">Secteur</span>
-            <div class="mobile-trend" id="trend-text-mobile"></div>
+    <!-- Zone où D3 génère la frise chronologique -->
+    <div id="timeline-viz"></div>
+
+    <!-- Barre de séparation épaisse et arrondie -->
+    <div class="separator-bar"></div>
+
+    <!-- Zone inférieure unifiée -->
+    <section class="bottom-section">
+
+      <!-- Colonne de gauche dynamique -->
+      <div class="left-panel">
+        <!-- Vue par défaut (aucune bulle survolée) -->
+        <div id="view-default" class="state-content">
+          <p id="desc-default" class="description-text"></p>
+          <div class="big-number desktop-only" id="trend-text"></div>
         </div>
 
-        <!-- Zone où D3 génère la frise chronologique -->
-        <div id="timeline-viz"></div>
+        <!-- Vue au survol d'une bulle -->
+        <div id="view-hover" class="state-content blue-text hidden">
+          <div class="big-number" id="hover-effectif">0</div>
+          <h2 id="hover-libelle" class="big-number">actifs</h2>
+          <div class="big-number" id="hover-annee"></div>
+        </div>
+      </div>
 
-        <!-- Barre de séparation épaisse et arrondie -->
-        <div class="separator-bar"></div>
+      <!-- Colonne de droite fixe : photo du métier -->
+      <div class="right-panel">
+        <div class="photo-container">
+          <img id="metier-photo" src="" alt="Illustration du métier" onload="this.style.display='block'"
+            onerror="this.style.display='none'">
+        </div>
+      </div>
 
-        <!-- Zone inférieure unifiée -->
-        <section class="bottom-section">
+    </section>
+  </main>
 
-            <!-- Colonne de gauche dynamique -->
-            <div class="left-panel">
-                <!-- Vue par défaut (aucune bulle survolée) -->
-                <div id="view-default" class="state-content">
-                    <p id="desc-default" class="description-text"></p>
-                    <div class="big-number desktop-only" id="trend-text"></div>
-                </div>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <p class="footer-logo">Job’Volution</p>
+          <p class="footer-tagline">L’évolution des métiers en France, en données.</p>
+        </div>
+        <div class="footer-col">
+          <h3>Données</h3>
+          <a href="https://dares.travail-emploi.gouv.fr/donnees/portraits-statistiques-des-metiers">Dares : Portraits statistiques des métiers</a>
+        </div>
+        <div class="footer-col">
+          <h3>Le site</h3>
+          <a class="plain" href="mentions-legales.html">Mentions légales</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Projet universitaire réalisé par trois étudiants</p>
+      </div>
+    </div>
+  </footer>
 
-                <!-- Vue au survol d'une bulle -->
-                <div id="view-hover" class="state-content blue-text hidden">
-                    <div class="big-number" id="hover-effectif">0</div>
-                    <h2 id="hover-libelle" class="big-number">actifs</h2>
-                    <div class="big-number" id="hover-annee"></div>
-                </div>
-            </div>
-
-            <!-- Colonne de droite FIXE : Photo du métier -->
-            <div class="right-panel">
-                <div class="photo-container">
-                    <img id="metier-photo" src="" alt="Illustration du métier" onload="this.style.display='block'"
-                        onerror="this.style.display='none'">
-                </div>
-            </div>
-
-        </section>
-    </main>
-
+  <script src="script.js"></script>
 </body>
-
 </html>
