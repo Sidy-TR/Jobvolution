@@ -3,7 +3,7 @@
 :root {
   --navy: #233c5c;
   --text: #344d6c;
-  --hero-bg: #f1f5fa;
+  --hero-bg: #479aff;
   --line: #d8e2ee;
   --white: #ffffff;
   --footer-label: #8a98ab;
@@ -99,14 +99,16 @@ a:focus-visible {
 
 /* ---------- Bandeau titre / séparation ---------- */
 
-.hero {
-  background: var(--hero-bg);
+
+  .hero {
+  background: transparent;
 }
 
 .hero-inner {
   max-width: 1080px;
   margin: 0 auto;
   padding: 26px 20px 36px;
+  background-color: #ebfdf9;
 }
 
 .eyebrow {
@@ -208,7 +210,7 @@ main {
 }
 
 .chrono-top {
-  background-color: transparent; /* Laisse apparaître le fond vert #ebfdf9 de la page */
+  background-color: transparent;
 }
 
 
