@@ -1,58 +1,105 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Accueil – Job’Volution</title>
-  <link rel="icon" type="image/png" href="img/embleme.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..800;1,9..40,300..800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
-<body>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="index.html">
-        <img src="img/embleme.svg" alt="">
-        <span>Job’Volution</span>
-      </a>
-      <nav class="main-nav" aria-label="Navigation principale">
-        <a href="index.html">Accueil</a>
-        <a href="chronologie.html">Chronologie</a>
-        <a href="mentions-legales.html">Mentions légales</a>
-      </nav>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Accueil – Job’Volution</title>
+    <link rel="icon" type="image/png" href="img/embleme.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..800;1,9..40,300..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="index.html">
+          <img src="img/embleme.svg" alt="" />
+          <span>Job’Volution</span>
+        </a>
+        <nav class="main-nav" aria-label="Navigation principale">
+          <a href="index.html">Accueil</a>
+          <a href="chronologie.html">Chronologie</a>
+          <a href="mentions-legales.html">Mentions légales</a>
+        </nav>
+      </div>
+    </header>
+
+    <div>
+      <div class="hero-inner"></div>
     </div>
-  </header>
 
-  <div>
-    <div class="hero-inner"></div>
-  </div>
-
-  <main></main>
-
-  <footer class="site-footer">
-    <div class="footer-inner">
-      <div class="footer-top">
-        <div class="footer-brand">
-          <p class="footer-logo">Job’Volution</p>
-          <p class="footer-tagline">L’évolution des métiers en France, en données.</p>
+    <main>
+      <!-- Exploration des métiers -->
+      <section class="exploration" aria-labelledby="exploration-titre">
+        <h1 id="exploration-titre">Explorer les métiers</h1>
+        <p>Évolution des effectifs en France de 2004 à 2024.</p>
+        <div class="exploration-filtres">
+          <div
+            class="filtres-tendance"
+            role="group"
+            aria-label="Filtrer par évolution"
+          >
+            <button type="button" data-tendance="tous" aria-pressed="true">
+              Tous
+            </button>
+            <button
+              type="button"
+              data-tendance="croissance"
+              aria-pressed="false"
+            >
+              En croissance
+            </button>
+            <button type="button" data-tendance="recul" aria-pressed="false">
+              En recul
+            </button>
+          </div>
+          <div class="filtre-secteur">
+            <label for="filtre-secteur">Secteurs :</label>
+            <select id="filtre-secteur" class="metier-select">
+              <option value="tous">Tous les secteurs</option>
+              <option value="Primaire">Primaire</option>
+              <option value="Secondaire">Secondaire</option>
+              <option value="Tertiaire">Tertiaire</option>
+            </select>
+          </div>
         </div>
-        <div class="footer-col">
-          <h3>Données</h3>
-          <a href="https://dares.travail-emploi.gouv.fr/donnees/portraits-statistiques-des-metiers">Dares : Portraits statistiques des métiers</a>
+        <p id="resultat-metiers" role="status">Chargement des métiers…</p>
+        <div id="liste-metiers" class="liste-metiers"></div>
+        <noscript>Activez JavaScript pour explorer les métiers.</noscript>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <p class="footer-logo">Job’Volution</p>
+            <p class="footer-tagline">
+              L’évolution des métiers en France, en données.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h3>Données</h3>
+            <a
+              href="https://dares.travail-emploi.gouv.fr/donnees/portraits-statistiques-des-metiers"
+              >Dares : Portraits statistiques des métiers</a
+            >
+          </div>
+          <div class="footer-col">
+            <h3>Le site</h3>
+            <a class="plain" href="mentions-legales.html">Mentions légales</a>
+          </div>
         </div>
-        <div class="footer-col">
-          <h3>Le site</h3>
-          <a class="plain" href="mentions-legales.html">Mentions légales</a>
+        <div class="footer-bottom">
+          <p>Projet universitaire réalisé par trois étudiants</p>
         </div>
       </div>
-      <div class="footer-bottom">
-        <p>Projet universitaire réalisé par trois étudiants</p>
-      </div>
-    </div>
-  </footer>
+    </footer>
 
-  <script src="script.js"></script>
-</body>
+    <script src="script.js"></script>
+  </body>
 </html>
