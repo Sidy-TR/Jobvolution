@@ -388,18 +388,6 @@ main {
   margin: 10px auto 30px auto;
 }
 
-/* Zone inférieure à deux colonnes */
-.bottom-section {
-  width: 94%;
-  max-width: 1260px;
-  margin: 0 auto;
-  padding-bottom: 40px;
-  display: grid;
-  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); 
-  gap: 40px;
-  align-items: center;
-}
-
 .left-panel,
 .right-panel {
   min-width: 0;
@@ -426,15 +414,6 @@ main {
   color: var(--navy);
 }
 
-.big-number {
-  margin: 5px 0;
-  font-size: 4.5rem;
-  font-weight: 800;
-  line-height: 1.15;
-  letter-spacing: -0.03em;
-  color: var(--navy);
-}
-
 .trend-line {
   display: flex;
   align-items: center;
@@ -452,14 +431,36 @@ main {
   color: var(--accent);
 }
 
+.bottom-section {
+  width: 94%;
+  max-width: 1260px;
+  margin: 0 auto;
+  padding-bottom: 40px;
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); /* Colonne de gauche rétrécie, photo agrandie */
+  gap: 36px;
+  align-items: center;
+}
+
+.big-number {
+  margin: 5px 0;
+  font-size: clamp(2.8rem, 4vw, 3.8rem); /* Légèrement plus compact pour tenir dans la colonne rétrécie */
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  color: var(--navy);
+}
+
 .photo-container {
   width: 100%;
-  height: 400px;
+  aspect-ratio: 16 / 10; /* Garde la forme rectangle paysage */
+  height: auto;
   background-color: var(--line);
   border-radius: 18px;
   overflow: hidden;
   box-shadow: 0 8px 20px rgba(35, 60, 92, 0.12);
 }
+
 
 #metier-photo {
   width: 100%;
