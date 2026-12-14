@@ -56,42 +56,44 @@
       </div>
     </div>
 
+    <!-- Exploration des métiers -->
+    <section class="exploration" aria-labelledby="exploration-titre">
+      <h1 id="exploration-titre">Explorer les métiers</h1>
+      <p>Évolution des effectifs en France de 2004 à 2024.</p>
+      <div class="exploration-filtres">
+        <div class="filtres-tendance" role="group" aria-label="Filtrer par évolution">
+          <button type="button" data-tendance="tous" aria-pressed="true">
+            Tous
+          </button>
+          <button type="button" data-tendance="croissance" aria-pressed="false">
+            En croissance
+          </button>
+          <button type="button" data-tendance="recul" aria-pressed="false">
+            En recul
+          </button>
+        </div>
+        <div class="filtre-secteur">
+          <label for="filtre-secteur">Secteurs :</label>
+          <select id="filtre-secteur" class="metier-select">
+            <option value="tous">Tous les secteurs</option>
+            <option value="Primaire">Primaire</option>
+            <option value="Secondaire">Secondaire</option>
+            <option value="Tertiaire">Tertiaire</option>
+          </select>
+        </div>
+      </div>
+
   </main>
 
-    <main>
-      <!-- Exploration des métiers -->
-      <section class="exploration" aria-labelledby="exploration-titre">
-        <h1 id="exploration-titre">Explorer les métiers</h1>
-        <p>Évolution des effectifs en France de 2004 à 2024.</p>
-        <div class="exploration-filtres">
-          <div
-            class="filtres-tendance"
-            role="group"
-            aria-label="Filtrer par évolution"
-          >
-            <button type="button" data-tendance="tous" aria-pressed="true">
-              Tous
-            </button>
-            <button
-              type="button"
-              data-tendance="croissance"
-              aria-pressed="false"
-            >
-              En croissance
-            </button>
-            <button type="button" data-tendance="recul" aria-pressed="false">
-              En recul
-            </button>
-          </div>
-          <div class="filtre-secteur">
-            <label for="filtre-secteur">Secteurs :</label>
-            <select id="filtre-secteur" class="metier-select">
-              <option value="tous">Tous les secteurs</option>
-              <option value="Primaire">Primaire</option>
-              <option value="Secondaire">Secondaire</option>
-              <option value="Tertiaire">Tertiaire</option>
-            </select>
-          </div>
+
+
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <p class="footer-logo">Job’Volution</p>
+          <p class="footer-tagline">L’évolution des métiers en France, en données.</p>
         </div>
         <div class="footer-col">
           <h3>Données</h3>
@@ -105,14 +107,20 @@
           <a href="https://www.strategie-plan.gouv.fr/publications/metiers-2030
 ">Haut-commissariat à la stratégie et au plan</a>
         </div>
-        <div class="footer-bottom">
-          <p>Projet universitaire réalisé par trois étudiants</p>
+        <div class="footer-col">
+          <h3>Le site</h3>
+          <a class="plain" href="mentions-legales.html">Mentions légales</a>
         </div>
       </div>
-    </footer>
+      <div class="footer-bottom">
+        <p>Projet universitaire réalisé par trois étudiants</p>
+      </div>
+    </div>
+  </footer>
 
   <script src="script.js"></script>
   <script src="pcs.js"></script>
+
 </body>
 
 </html>
